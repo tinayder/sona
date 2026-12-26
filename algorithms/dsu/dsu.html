@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>DSU – Sona</title>
+    <link rel="stylesheet" href="dsu.css">
+    <script src="dsu.js" defer></script>
+</head>
+<body>
+<header class="header">
+    <a href="../../index.html" class="logo">Sona</a>
+
+    <nav class="nav">
+        <div class="dropdown">
+            <button class="dropbtn">Graphs</button>
+            <div class="dropdown-content">
+                <a href="../dfs/dfs.html">DFS</a>
+                <a href="../bfs/bfs.html">BFS</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <button class="dropbtn">Structures</button>
+            <div class="dropdown-content">
+                <a href="../dsu/dsu.html">DSU</a>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<div class="controls">
+    <button class="ctrl" id="btn-prev">←</button>
+    <button class="ctrl" id="btn-next">→</button>
+    <button class="ctrl" id="btn-reset">⟲</button>
+</div>
+
+<main class="workspace">
+    <aside class="sidebar-left">
+        <div>
+            <div class="section-title">Settings</div>
+            <div class="toggle-group" style="margin-bottom: 8px;">
+                <button>0-index</button>
+                <button class="active">1-index</button>
+            </div>
+            <div class="toggle-group">
+                <button class="active">path compress</button>
+                <button>no compress</button>
+            </div>
+        </div>
+
+        <div>
+            <div class="section-title">Elements (N)</div>
+            <input type="number" id="dsu-size" value="6" min="1" max="20">
+        </div>
+
+        <div style="flex: 1; display: flex; flex-direction: column;">
+            <div class="section-title">Operations</div>
+            <textarea id="dsu-input" placeholder="union 1 2
+union 3 4
+union 2 4
+find 1"></textarea>
+        </div>
+    </aside>
+
+    <section class="canvas-container">
+        <svg id="graph-canvas"></svg>
+    </section>
+
+    <aside class="sidebar-right">
+        <div>
+            <div class="section-title">Current operation</div>
+            <div class="info-box" id="op-box">Init</div>
+        </div>
+
+        <div>
+            <div class="section-title">Parent</div>
+            <div class="info-box" id="parent-box">Empty</div>
+        </div>
+
+        <div>
+            <div class="section-title">Size</div>
+            <div class="info-box" id="size-box">Empty</div>
+        </div>
+    </aside>
+</main>
+</body>
+</html>
