@@ -7,73 +7,73 @@
     <script src="dfs.js" defer></script>
 </head>
 <body>
-<header class="header">
-    <a href="../../index.html" class="logo">Sona</a>
+    <header class="header">
+        <a href="../../index.html" class="logo">Sona</a>
 
-    <nav class="nav">
-        <div class="dropdown">
-            <button class="dropbtn">Graphs</button>
-            <div class="dropdown-content">
-                <a href="../dfs/dfs.html">DFS</a>
-                <a href="../bfs/bfs.html">BFS</a>
+        <nav class="nav">
+            <div class="dropdown">
+                <button class="dropbtn">Graphs</button>
+                <div class="dropdown-content">
+                    <a href="../dfs/dfs.html">DFS</a>
+                    <a href="../bfs/bfs.html">BFS</a>
+                </div>
             </div>
-        </div>
 
-        <div class="dropdown">
-            <button class="dropbtn">Structures</button>
-            <div class="dropdown-content">
-                <a href="../dsu/dsu.html">DSU</a>
+            <div class="dropdown">
+                <button class="dropbtn">Structures</button>
+                <div class="dropdown-content">
+                    <a href="../dsu/dsu.html">DSU</a>
+                </div>
             </div>
-        </div>
-    </nav>
-</header>
+        </nav>
+    </header>
 
-<div class="controls">
-    <button class="ctrl" id="btn-prev">←</button>
-    <button class="ctrl" id="btn-next">→</button>
-    <button class="ctrl" id="btn-reset">⟲</button>
-</div>
+    <div class="controls">
+        <button class="ctrl" id="btn-prev">←</button>
+        <button class="ctrl" id="btn-next">→</button>
+        <button class="ctrl" id="btn-reset">⟲</button>
+    </div>
 
-<main class="workspace">
-    <aside class="sidebar-left">
-        <div>
-            <div class="section-title">Settings</div>
-            <div class="toggle-group" style="margin-bottom: 8px;">
-                <button class="active">directed</button>
-                <button>undirected</button>
+    <main class="workspace">
+        <aside class="sidebar-left">
+            <div>
+                <div class="section-title">Settings</div>
+                <div class="toggle-group" style="margin-bottom: 8px;">
+                    <button class="active">directed</button>
+                    <button>undirected</button>
+                </div>
+                <div class="toggle-group">
+                    <button>0-index</button>
+                    <button class="active">1-index</button>
+                </div>
             </div>
-            <div class="toggle-group">
-                <button>0-index</button>
-                <button class="active">1-index</button>
+
+            <div style="flex: 1; display: flex; flex-direction: column;">
+                <div class="section-title">Edge list</div>
+                <textarea id="graph-input" placeholder="1 2&#10;1 3&#10;2 4&#10;2 5"></textarea>
             </div>
-        </div>
+        </aside>
 
-        <div style="flex: 1; display: flex; flex-direction: column;">
-            <div class="section-title">Edge list</div>
-            <textarea id="graph-input" placeholder="1 2&#10;1 3&#10;2 4&#10;2 5"></textarea>
-        </div>
-    </aside>
+        <section class="canvas-container" id="canvas-wrapper">
+            <svg id="graph-canvas"></svg>
+        </section>
 
-    <section class="canvas-container" id="canvas-wrapper">
-        <svg id="graph-canvas"></svg>
-    </section>
+        <aside class="sidebar-right">
+            <div>
+                <div class="section-title">Stack</div>
+                <div class="info-box" id="queue-box">Empty</div>
+            </div>
 
-    <aside class="sidebar-right">
-        <div>
-            <div class="section-title">Stack</div>
-            <div class="info-box" id="queue-box">Empty</div>
-        </div>
+            <div>
+                <div class="section-title">Visited</div>
+                <div class="info-box" id="visited-box">Empty</div>
+            </div>
 
-        <div>
-            <div class="section-title">Visited</div>
-            <div class="info-box" id="visited-box">Empty</div>
-        </div>
-
-        <div>
-            <div class="section-title">Distance</div>
-            <div class="info-box" id="dist-box">Empty</div>
-        </div>
-    </aside>
-</main>
+            <div>
+                <div class="section-title">Distance</div>
+                <div class="info-box" id="dist-box">Empty</div>
+            </div>
+        </aside>
+    </main>
 </body>
 </html>
